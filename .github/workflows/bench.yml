@@ -1,0 +1,28 @@
+name: Update benchmark leaders
+on:
+  schedule:
+    - cron: '17 9 * * *'   # once a day
+  workflow_dispatch:        # plus a "Run workflow" button for a manual run
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Download Epoch AI benchmark data
+        run: |
+          curl -fsSL -o data.zip https://epoch.ai/data/benchmark_data.zip
+          mkdir -p data && unzip -o -q data.zip -d data
+      - name: Build bench.json
+        run: node build.mjs
+      - name: Save if changed
+        run: |
+          git config user.name "bench-bot"
+          git config user.email "bench-bot@users.noreply.github.com"
+          git add bench.json
+          git diff --cached --quiet || git commit -m "Update benchmark leaders"
+          git push
