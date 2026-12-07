@@ -1,0 +1,150 @@
+{
+ "at": "2026-12-07T11:29:43.946Z",
+ "source": "Epoch AI, Capabilities & benchmarking (epoch.ai/benchmarks), CC BY 4.0",
+ "benches": [
+  {
+   "name": "SWE-bench Verified",
+   "unit": "pct",
+   "top": [
+    {
+     "model": "claude-opus-4-7",
+     "org": "Anthropic",
+     "score": 83.5,
+     "released": "2026-04-16"
+    },
+    {
+     "model": "gpt-5.5-pre-release",
+     "org": "OpenAI",
+     "score": 80.6,
+     "released": "2026-04-23"
+    },
+    {
+     "model": "gemini-3.5-flash",
+     "org": "Google DeepMind",
+     "score": 79.3,
+     "released": "2026-05-19"
+    }
+   ]
+  },
+  {
+   "name": "GPQA Diamond",
+   "unit": "pct",
+   "top": [
+    {
+     "model": "gpt-6.2-astra",
+     "org": "OpenAI",
+     "score": 96.8,
+     "released": "2026-11-17"
+    },
+    {
+     "model": "gemini-4-hydrogen",
+     "org": "Google DeepMind",
+     "score": 96.8,
+     "released": "2026-11-12"
+    },
+    {
+     "model": "gemini-4-carbon",
+     "org": "Google DeepMind",
+     "score": 96.5,
+     "released": "2026-11-10"
+    }
+   ]
+  },
+  {
+   "name": "FrontierMath",
+   "unit": "pct",
+   "top": [
+    {
+     "model": "gpt-5.5-pro-pre-release",
+     "org": "OpenAI",
+     "score": 52.4,
+     "released": "2026-04-23"
+    },
+    {
+     "model": "gpt-5.5-pre-release",
+     "org": "OpenAI",
+     "score": 51.7,
+     "released": "2026-04-23"
+    },
+    {
+     "model": "gpt-5.4-pro-2026-03-05",
+     "org": "OpenAI",
+     "score": 50,
+     "released": "2026-03-05"
+    }
+   ]
+  },
+  {
+   "name": "Terminal-Bench",
+   "unit": "pct",
+   "top": [
+    {
+     "model": "GPT-5.5",
+     "org": "OpenAI",
+     "score": 84.7,
+     "released": "2026-04-23"
+    },
+    {
+     "model": "GPT-5.4",
+     "org": "OpenAI",
+     "score": 81.8,
+     "released": "2026-03-05"
+    },
+    {
+     "model": "Gemini 3.1 Pro",
+     "org": "Google DeepMind",
+     "score": 80.2,
+     "released": "2026-02-19"
+    }
+   ]
+  },
+  {
+   "name": "OSWorld",
+   "unit": "pct",
+   "top": [
+    {
+     "model": "Claude Opus 5",
+     "org": "Anthropic",
+     "score": 31.4,
+     "released": "2026-07-24"
+    },
+    {
+     "model": "GPT-5.6 Sol",
+     "org": "OpenAI",
+     "score": 27.3,
+     "released": "2026-07-09"
+    },
+    {
+     "model": "Claude Opus 4.8",
+     "org": "Anthropic",
+     "score": 20.6,
+     "released": "2026-05-28"
+    }
+   ]
+  },
+  {
+   "name": "METR time horizon",
+   "unit": "min",
+   "top": [
+    {
+     "model": "claude-mythos-preview-early",
+     "org": "Anthropic",
+     "score": 1045,
+     "released": "2026-04-07"
+    },
+    {
+     "model": "claude-opus-4-6",
+     "org": "Anthropic",
+     "score": 719,
+     "released": "2026-02-05"
+    },
+    {
+     "model": "gemini-3.1-pro-preview",
+     "org": "Google DeepMind",
+     "score": 384,
+     "released": "2026-02-19"
+    }
+   ]
+  }
+ ]
+}
