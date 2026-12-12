@@ -1,15 +1,10 @@
 // Daily check of the skill repos the dashboard lists. Writes skills.json: dates, release tags and skill folder names.
-// The list is read from the dashboard's public skills-data.js (argument 1 may be a local file instead). No verdicts.
-// A push to this file, or the "Run workflow" button, runs the check at once.
+// The list of links is skills-list.json, committed beside this file. No verdicts.
+// A push to this file or the list, or the "Run workflow" button, runs the check at once.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
-import vm from 'node:vm';
 import { buildFeed } from './skills-lib.mjs';
 
-const src = process.argv[2] || 'https://home-dashboard.jhank12888.workers.dev/skills-data.js';
-const text = /^https:/.test(src) ? await fetch(src).then((r) => { if (!r.ok) throw new Error('list ' + r.status); return r.text(); }) : readFileSync(src, 'utf8');
-const w = {};
-vm.runInNewContext(text, { window: w });
-const urls = w.AIQ_SKILLS.list.map((r) => r[1]);
+const urls = JSON.parse(readFileSync('skills-list.json', 'utf8'));
 
 const token = process.env.GITHUB_TOKEN;
 async function gh(path) {

@@ -4,7 +4,7 @@ on:
     - cron: '47 9 * * *'   # once a day, after the benchmark job
   workflow_dispatch:        # plus a "Run workflow" button for a manual run
   push:                     # and once when the script itself changes
-    paths: ['skills.mjs', 'skills-lib.mjs', '.github/workflows/skills.yml']
+    paths: ['skills-list.json', 'skills.mjs', 'skills-lib.mjs', '.github/workflows/skills.yml']
 permissions:
   contents: write
 jobs:
