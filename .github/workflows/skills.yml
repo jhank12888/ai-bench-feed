@@ -1,0 +1,29 @@
+name: Check skill repos
+on:
+  schedule:
+    - cron: '47 9 * * *'   # once a day, after the benchmark job
+  workflow_dispatch:        # plus a "Run workflow" button for a manual run
+  push:                     # and once when the script itself changes
+    paths: ['skills.mjs', 'skills-lib.mjs', '.github/workflows/skills.yml']
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build skills.json
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node skills.mjs
+      - name: Save
+        run: |
+          git config user.name "skills-bot"
+          git config user.email "skills-bot@users.noreply.github.com"
+          git add skills.json
+          git diff --cached --quiet || git commit -m "Check skill repos"
+          git pull --rebase
+          git push

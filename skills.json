@@ -1,0 +1,2508 @@
+{
+ "at": "2026-12-12T06:39:40.583Z",
+ "rows": {
+  "https://github.com/mattpocock/skills/blob/main/skills/in-progress/chief-of-staff/SKILL.md": {
+   "day": "2026-11-24",
+   "path": "skills/in-progress/chief-of-staff"
+  },
+  "https://github.com/mattpocock/skills/blob/main/skills/productivity/teach/SKILL.md": {
+   "day": "2026-12-06",
+   "path": "skills/productivity/teach"
+  },
+  "https://github.com/wheresryan22/anatomy": {
+   "day": "2026-10-18",
+   "path": ""
+  },
+  "https://github.com/coreyhaines31/marketingskills/blob/main/skills/marketing-psychology/SKILL.md": {
+   "day": "2026-11-09",
+   "path": "skills/marketing-psychology"
+  },
+  "https://github.com/mvanhorn/last30days-skill": {
+   "day": "2026-12-11",
+   "path": ""
+  },
+  "https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md": {
+   "day": "2026-07-10",
+   "path": "skills/find-skills"
+  },
+  "https://github.com/obra/superpowers": {
+   "day": "2026-12-11",
+   "path": ""
+  },
+  "https://github.com/thedotmack/claude-mem": {
+   "day": "2026-12-11",
+   "path": ""
+  },
+  "https://github.com/pbakaus/impeccable": {
+   "day": "2026-12-11",
+   "path": ""
+  },
+  "https://github.com/rebelytics/one-skill-to-rule-them-all": {
+   "day": "2026-12-04",
+   "path": ""
+  },
+  "https://github.com/tashfeenahmed/freellmapi": {
+   "day": "2026-12-11",
+   "path": ""
+  },
+  "https://github.com/Graphify-Labs/graphify": {
+   "day": "2026-12-08",
+   "path": ""
+  },
+  "https://github.com/microsoft/TokenEconomizer": {
+   "day": "2026-12-01",
+   "path": ""
+  },
+  "https://github.com/DietrichGebert/ponytail": {
+   "day": "2026-12-11",
+   "path": ""
+  },
+  "https://github.com/heydamir/unslop": {
+   "day": "2026-12-11",
+   "path": ""
+  },
+  "https://github.com/google-labs-code/stitch-skills": {
+   "day": "2026-12-10",
+   "path": ""
+  },
+  "https://github.com/Panniantong/Agent-Reach": {
+   "day": "2026-11-24",
+   "path": ""
+  },
+  "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-code-setup/README.md": {
+   "day": "2026-12-03",
+   "path": "plugins/claude-code-setup"
+  },
+  "https://github.com/affaan-m/ECC": {
+   "day": "2026-11-19",
+   "path": ""
+  }
+ },
+ "repos": {
+  "mattpocock/skills": {
+   "release": {
+    "tag": "v1.3.2",
+    "day": "2026-10-29"
+   },
+   "folders": {
+    "pr": [
+     "",
+     "skills/engineering/pr"
+    ],
+    "tdd": [
+     "",
+     "skills/engineering/tdd"
+    ],
+    "retro": [
+     "",
+     "skills/engineering/retro"
+    ],
+    "triage": [
+     "",
+     "skills/engineering/triage"
+    ],
+    "wizard": [
+     "",
+     "skills/engineering/wizard"
+    ],
+    "teach": [
+     "",
+     "skills/productivity/teach"
+    ],
+    "to-spec": [
+     "",
+     "skills/engineering/to-spec"
+    ],
+    "loop-me": [
+     "",
+     "skills/in-progress/loop-me"
+    ],
+    "ask-matt": [
+     "",
+     "skills/engineering/ask-matt"
+    ],
+    "research": [
+     "",
+     "skills/engineering/research"
+    ],
+    "handoff": [
+     "",
+     "skills/productivity/handoff"
+    ],
+    "implement": [
+     "",
+     "skills/engineering/implement"
+    ],
+    "prototype": [
+     "",
+     "skills/engineering/prototype"
+    ],
+    "wayfinder": [
+     "",
+     "skills/engineering/wayfinder"
+    ],
+    "setup-pre-commit": [
+     "",
+     "skills/misc/setup-pre-commit"
+    ],
+    "grill-me": [
+     "",
+     "skills/productivity/grill-me"
+    ],
+    "grilling": [
+     "",
+     "skills/productivity/grilling"
+    ],
+    "to-tickets": [
+     "",
+     "skills/engineering/to-tickets"
+    ],
+    "wait-what": [
+     "",
+     "skills/productivity/wait-what"
+    ],
+    "code-review": [
+     "",
+     "skills/engineering/code-review"
+    ],
+    "scaffold-exercises": [
+     "",
+     "skills/misc/scaffold-exercises"
+    ],
+    "perfect-docs": [
+     "",
+     "skills/in-progress/perfect-docs"
+    ],
+    "migrate-to-shoehorn": [
+     "",
+     "skills/misc/migrate-to-shoehorn"
+    ],
+    "writing-beats": [
+     "",
+     "skills/in-progress/writing-beats"
+    ],
+    "writing-shape": [
+     "",
+     "skills/in-progress/writing-shape"
+    ],
+    "implement-spec": [
+     "",
+     "skills/engineering/implement-spec"
+    ],
+    "chief-of-staff": [
+     "",
+     "skills/in-progress/chief-of-staff"
+    ],
+    "claude-handoff": [
+     "",
+     "skills/in-progress/claude-handoff"
+    ],
+    "codebase-design": [
+     "",
+     "skills/engineering/codebase-design"
+    ],
+    "diagnosing-bugs": [
+     "",
+     "skills/engineering/diagnosing-bugs"
+    ],
+    "domain-modeling": [
+     "",
+     "skills/engineering/domain-modeling"
+    ],
+    "grill-with-docs": [
+     "",
+     "skills/engineering/grill-with-docs"
+    ],
+    "software-factory": [
+     "",
+     "skills/in-progress/software-factory"
+    ],
+    "writing-fragments": [
+     "",
+     "skills/in-progress/writing-fragments"
+    ],
+    "to-questionnaire": [
+     "",
+     "skills/productivity/to-questionnaire"
+    ],
+    "git-guardrails-claude-code": [
+     "",
+     "skills/misc/git-guardrails-claude-code"
+    ],
+    "writing-for-agents": [
+     "",
+     "skills/productivity/writing-for-agents"
+    ],
+    "setup-ts-deep-modules": [
+     "",
+     "skills/in-progress/setup-ts-deep-modules"
+    ],
+    "setup-matt-pocock-skills": [
+     "",
+     "skills/engineering/setup-matt-pocock-skills"
+    ],
+    "improve-codebase-architecture": [
+     "",
+     "skills/engineering/improve-codebase-architecture"
+    ]
+   }
+  },
+  "wheresryan22/anatomy": {
+   "release": {
+    "tag": "v1.1.0",
+    "day": "2026-10-12"
+   },
+   "folders": {}
+  },
+  "coreyhaines31/marketingskills": {
+   "release": {
+    "tag": "v2.14.59",
+    "day": "2026-12-10"
+   },
+   "folders": {
+    "ads": [
+     "",
+     "skills/ads"
+    ],
+    "aso": [
+     "",
+     "skills/aso"
+    ],
+    "cro": [
+     "",
+     "skills/cro"
+    ],
+    "sms": [
+     "",
+     "skills/sms"
+    ],
+    "image": [
+     "",
+     "skills/image"
+    ],
+    "video": [
+     "",
+     "skills/video"
+    ],
+    "ai-seo": [
+     "",
+     "skills/ai-seo"
+    ],
+    "emails": [
+     "",
+     "skills/emails"
+    ],
+    "events": [
+     "",
+     "skills/events"
+    ],
+    "launch": [
+     "",
+     "skills/launch"
+    ],
+    "offers": [
+     "",
+     "skills/offers"
+    ],
+    "popups": [
+     "",
+     "skills/popups"
+    ],
+    "revops": [
+     "",
+     "skills/revops"
+    ],
+    "schema": [
+     "",
+     "skills/schema"
+    ],
+    "signup": [
+     "",
+     "skills/signup"
+    ],
+    "social": [
+     "",
+     "skills/social"
+    ],
+    "pricing": [
+     "",
+     "skills/pricing"
+    ],
+    "paywalls": [
+     "",
+     "skills/paywalls"
+    ],
+    "analytics": [
+     "",
+     "skills/analytics"
+    ],
+    "referrals": [
+     "",
+     "skills/referrals"
+    ],
+    "seo-audit": [
+     "",
+     "skills/seo-audit"
+    ],
+    "ab-testing": [
+     "",
+     "skills/ab-testing"
+    ],
+    "cold-email": [
+     "",
+     "skills/cold-email"
+    ],
+    "free-tools": [
+     "",
+     "skills/free-tools"
+    ],
+    "onboarding": [
+     "",
+     "skills/onboarding"
+    ],
+    "ad-creative": [
+     "",
+     "skills/ad-creative"
+    ],
+    "attribution": [
+     "",
+     "skills/attribution"
+    ],
+    "competitors": [
+     "",
+     "skills/competitors"
+    ],
+    "copywriting": [
+     "",
+     "skills/copywriting"
+    ],
+    "prospecting": [
+     "",
+     "skills/prospecting"
+    ],
+    "co-marketing": [
+     "",
+     "skills/co-marketing"
+    ],
+    "copy-editing": [
+     "",
+     "skills/copy-editing"
+    ],
+    "lead-magnets": [
+     "",
+     "skills/lead-magnets"
+    ],
+    "link-building": [
+     "",
+     "skills/link-building"
+    ],
+    "marketing-plan": [
+     "",
+     "skills/marketing-plan"
+    ],
+    "marketing-ideas": [
+     "",
+     "skills/marketing-ideas"
+    ],
+    "marketing-loops": [
+     "",
+     "skills/marketing-loops"
+    ],
+    "churn-prevention": [
+     "",
+     "skills/churn-prevention"
+    ],
+    "content-strategy": [
+     "",
+     "skills/content-strategy"
+    ],
+    "programmatic-seo": [
+     "",
+     "skills/programmatic-seo"
+    ],
+    "public-relations": [
+     "",
+     "skills/public-relations"
+    ],
+    "sales-enablement": [
+     "",
+     "skills/sales-enablement"
+    ],
+    "customer-research": [
+     "",
+     "skills/customer-research"
+    ],
+    "marketing-council": [
+     "",
+     "skills/marketing-council"
+    ],
+    "product-marketing": [
+     "",
+     "skills/product-marketing"
+    ],
+    "site-architecture": [
+     "",
+     "skills/site-architecture"
+    ],
+    "community-marketing": [
+     "",
+     "skills/community-marketing"
+    ],
+    "conversion-tracking": [
+     "",
+     "skills/conversion-tracking"
+    ],
+    "competitor-profiling": [
+     "",
+     "skills/competitor-profiling"
+    ],
+    "influencer-marketing": [
+     "",
+     "skills/influencer-marketing"
+    ],
+    "marketing-psychology": [
+     "",
+     "skills/marketing-psychology"
+    ],
+    "directory-submissions": [
+     "",
+     "skills/directory-submissions"
+    ],
+    "reverse-engineer-marketing": [
+     "",
+     "skills/reverse-engineer-marketing"
+    ]
+   }
+  },
+  "mvanhorn/last30days-skill": {
+   "release": {
+    "tag": "v4.10.0",
+    "day": "2026-12-09"
+   },
+   "folders": {
+    "last30days": [
+     "",
+     "skills/last30days"
+    ]
+   }
+  },
+  "vercel-labs/skills": {
+   "release": {
+    "tag": "v1.10.1",
+    "day": "2026-12-03"
+   },
+   "folders": {
+    "find-skills": [
+     "",
+     "skills/find-skills"
+    ],
+    "triage": [
+     "",
+     ".automations/triage/skills/triage"
+    ],
+    "pr-labeling": [
+     "",
+     ".automations/pr-labeling/skills/pr-labeling"
+    ]
+   }
+  },
+  "obra/superpowers": {
+   "release": {
+    "tag": "v7.1.0",
+    "day": "2026-12-11"
+   },
+   "folders": {
+    "brainstorming": [
+     "",
+     "skills/brainstorming"
+    ],
+    "writing-plans": [
+     "",
+     "skills/writing-plans"
+    ],
+    "writing-skills": [
+     "",
+     "skills/writing-skills"
+    ],
+    "executing-plans": [
+     "",
+     "skills/executing-plans"
+    ],
+    "using-superpowers": [
+     "",
+     "skills/using-superpowers"
+    ],
+    "using-git-worktrees": [
+     "",
+     "skills/using-git-worktrees"
+    ],
+    "systematic-debugging": [
+     "",
+     "skills/systematic-debugging"
+    ],
+    "receiving-code-review": [
+     "",
+     "skills/receiving-code-review"
+    ],
+    "diagnosing-superpowers": [
+     "",
+     "skills/diagnosing-superpowers"
+    ],
+    "requesting-code-review": [
+     "",
+     "skills/requesting-code-review"
+    ],
+    "test-driven-development": [
+     "",
+     "skills/test-driven-development"
+    ],
+    "dispatching-parallel-agents": [
+     "",
+     "skills/dispatching-parallel-agents"
+    ],
+    "subagent-driven-development": [
+     "",
+     "skills/subagent-driven-development"
+    ],
+    "finishing-a-development-branch": [
+     "",
+     "skills/finishing-a-development-branch"
+    ],
+    "verification-before-completion": [
+     "",
+     "skills/verification-before-completion"
+    ]
+   }
+  },
+  "thedotmack/claude-mem": {
+   "release": {
+    "tag": "v17.3.7",
+    "day": "2026-12-11"
+   },
+   "folders": {
+    "openclaw": [
+     "",
+     "openclaw"
+    ],
+    "do": [
+     "",
+     "plugin/skills/do"
+    ],
+    "build": [
+     "",
+     "plugin/skills/build"
+    ],
+    "babysit": [
+     "",
+     "plugin/skills/babysit"
+    ],
+    "handoff": [
+     "",
+     "plugin/skills/handoff"
+    ],
+    "release": [
+     "",
+     "plugin/skills/release"
+    ],
+    "standup": [
+     "",
+     "plugin/skills/standup"
+    ],
+    "what-the": [
+     "",
+     "plugin/skills/what-the"
+    ],
+    "mem-setup": [
+     "",
+     "cowork/skills/mem-setup"
+    ],
+    "ccs-align": [
+     "",
+     "plugin/skills/ccs-align"
+    ],
+    "childhood": [
+     "",
+     "plugin/skills/childhood"
+    ],
+    "design-is": [
+     "",
+     "plugin/skills/design-is"
+    ],
+    "make-plan": [
+     "",
+     "plugin/skills/make-plan"
+    ],
+    "mem-search": [
+     "",
+     "cowork/skills/mem-search"
+    ],
+    "cloud-sync": [
+     "",
+     "plugin/skills/cloud-sync"
+    ],
+    "pathfinder": [
+     "",
+     "plugin/skills/pathfinder"
+    ],
+    "screenpipe": [
+     "",
+     "plugin/skills/screenpipe"
+    ],
+    "wowerpoint": [
+     "",
+     "plugin/skills/wowerpoint"
+    ],
+    "owner-goals": [
+     "",
+     "plugin/skills/owner-goals"
+    ],
+    "backup-setup": [
+     "",
+     "plugin/skills/backup-setup"
+    ],
+    "how-it-works": [
+     "",
+     "plugin/skills/how-it-works"
+    ],
+    "mode-creator": [
+     "",
+     "plugin/skills/mode-creator"
+    ],
+    "oh-my-issues": [
+     "",
+     "plugin/skills/oh-my-issues"
+    ],
+    "version-bump": [
+     "",
+     "plugin/skills/version-bump"
+    ],
+    "smart-explore": [
+     "",
+     "plugin/skills/smart-explore"
+    ],
+    "learn-codebase": [
+     "",
+     "plugin/skills/learn-codebase"
+    ],
+    "weekly-digests": [
+     "",
+     "plugin/skills/weekly-digests"
+    ],
+    "knowledge-agent": [
+     "",
+     "plugin/skills/knowledge-agent"
+    ],
+    "timeline-report": [
+     "",
+     "plugin/skills/timeline-report"
+    ],
+    "community-sweep": [
+     "",
+     ".claude/skills/community-sweep"
+    ],
+    "request-progress": [
+     "",
+     "plugin/skills/request-progress"
+    ],
+    "agent-cost-report": [
+     "",
+     "cowork/skills/agent-cost-report"
+    ],
+    "build-and-release": [
+     "",
+     "plugin/skills/build-and-release"
+    ],
+    "install": [
+     "",
+     "claude-mem-cursor/skills/install"
+    ],
+    "host-observer": [
+     "",
+     "claude-mem-grok-bot/skills/host-observer"
+    ],
+    "eve-chat-template-eve": [
+     "",
+     "integrations/eve/template/.agents/skills/eve-chat-template-eve"
+    ],
+    "dashboard-chat-best-practices": [
+     "",
+     "integrations/eve/template/.agents/skills/dashboard-chat-best-practices"
+    ]
+   }
+  },
+  "pbakaus/impeccable": {
+   "release": {
+    "tag": "engine-v0.1.46",
+    "day": "2026-12-11"
+   },
+   "folders": {
+    "impeccable": [
+     "",
+     ".pi/skills/impeccable"
+    ],
+    "audit": [
+     "",
+     "tests/oracle/workspaces/ctx-pin/.claude/skills/audit"
+    ]
+   }
+  },
+  "rebelytics/one-skill-to-rule-them-all": {
+   "release": {
+    "tag": "v3.14.0",
+    "day": "2026-12-04"
+   },
+   "folders": {
+    "task-observer": [
+     "",
+     "skills/task-observer"
+    ]
+   }
+  },
+  "tashfeenahmed/freellmapi": {
+   "release": {
+    "tag": "v0.16.72",
+    "day": "2026-12-11"
+   },
+   "folders": {}
+  },
+  "Graphify-Labs/graphify": {
+   "release": {
+    "tag": "v0.9.129",
+    "day": "2026-12-08"
+   },
+   "folders": {
+    "graphify": [
+     "",
+     "skills/graphify"
+    ]
+   }
+  },
+  "microsoft/TokenEconomizer": {
+   "release": {
+    "tag": "v0.1.0",
+    "day": "2026-10-26"
+   },
+   "folders": {
+    "repos": [
+     "",
+     "plugin/codex-skills/repos"
+    ],
+    "config": [
+     "",
+     "plugin/codex-skills/config"
+    ],
+    "status": [
+     "",
+     "plugin/codex-skills/status"
+    ],
+    "toolprune": [
+     "",
+     "plugin/codex-skills/toolprune"
+    ],
+    "microskills": [
+     "",
+     "plugin/codex-skills/microskills"
+    ]
+   }
+  },
+  "DietrichGebert/ponytail": {
+   "release": {
+    "tag": "v5.4.0",
+    "day": "2026-12-11"
+   },
+   "folders": {
+    "ponytail": [
+     "",
+     "skills/ponytail"
+    ],
+    "ponytail-debt": [
+     "",
+     "skills/ponytail-debt"
+    ],
+    "ponytail-gain": [
+     "",
+     "skills/ponytail-gain"
+    ],
+    "ponytail-help": [
+     "",
+     "skills/ponytail-help"
+    ],
+    "ponytail-audit": [
+     "",
+     "skills/ponytail-audit"
+    ],
+    "ponytail-review": [
+     "",
+     "skills/ponytail-review"
+    ],
+    "ponytail-task-to-pr": [
+     "",
+     "skills/ponytail-task-to-pr"
+    ]
+   }
+  },
+  "heydamir/unslop": {
+   "release": null,
+   "folders": {
+    "unslop": [
+     "",
+     "skills/unslop"
+    ]
+   }
+  },
+  "google-labs-code/stitch-skills": {
+   "release": {
+    "tag": "v1.0",
+    "day": "2026-05-18"
+   },
+   "folders": {
+    "remotion": [
+     "",
+     "plugins/stitch-build/skills/remotion"
+    ],
+    "shadcn-ui": [
+     "",
+     "plugins/stitch-build/skills/shadcn-ui"
+    ],
+    "site-md": [
+     "",
+     "plugins/stitch-utilities/skills/site-md"
+    ],
+    "react-native": [
+     "",
+     "plugins/stitch-build/skills/react-native"
+    ],
+    "design-md": [
+     "",
+     "plugins/stitch-utilities/skills/design-md"
+    ],
+    "code-to-design": [
+     "",
+     "plugins/stitch-design/skills/code-to-design"
+    ],
+    "stitch-loop": [
+     "",
+     "plugins/stitch-utilities/skills/stitch-loop"
+    ],
+    "react-components": [
+     "",
+     "plugins/stitch-build/skills/react-components"
+    ],
+    "generate-design": [
+     "",
+     "plugins/stitch-design/skills/generate-design"
+    ],
+    "taste-design": [
+     "",
+     "plugins/stitch-utilities/skills/taste-design"
+    ],
+    "upload-to-stitch": [
+     "",
+     "plugins/stitch-design/skills/upload-to-stitch"
+    ],
+    "extract-design-md": [
+     "",
+     "plugins/stitch-design/skills/extract-design-md"
+    ],
+    "enhance-prompt": [
+     "",
+     "plugins/stitch-utilities/skills/enhance-prompt"
+    ],
+    "react-vite-dashboard": [
+     "",
+     "plugins/stitch-build/skills/react-vite-dashboard"
+    ],
+    "extract-static-html": [
+     "",
+     "plugins/stitch-design/skills/extract-static-html"
+    ],
+    "manage-design-system": [
+     "",
+     "plugins/stitch-design/skills/manage-design-system"
+    ]
+   }
+  },
+  "Panniantong/Agent-Reach": {
+   "release": {
+    "tag": "v1.6.1",
+    "day": "2026-11-01"
+   },
+   "folders": {
+    "skill": [
+     "",
+     "agent_reach/skill"
+    ]
+   }
+  },
+  "anthropics/claude-plugins-official": {
+   "release": null,
+   "folders": {
+    "solo": [
+     "",
+     "plugins/math-proof/skills/solo"
+    ],
+    "faq": [
+     "",
+     "plugins/champion-kit/skills/faq"
+    ],
+    "siege": [
+     "",
+     "plugins/math-proof/skills/siege"
+    ],
+    "receipts": [
+     "",
+     "plugins/receipts/skills/receipts"
+    ],
+    "climb": [
+     "",
+     "plugins/champion-kit/skills/climb"
+    ],
+    "maturity": [
+     "",
+     "plugins/champion-kit/skills/maturity"
+    ],
+    "patterns": [
+     "",
+     "plugins/champion-kit/skills/patterns"
+    ],
+    "routines": [
+     "",
+     "plugins/champion-kit/skills/routines"
+    ],
+    "m5-onboard": [
+     "",
+     "plugins/cwc-makers/skills/m5-onboard"
+    ],
+    "writing-rules": [
+     "",
+     "plugins/hookify/skills/writing-rules"
+    ],
+    "playground": [
+     "",
+     "plugins/playground/skills/playground"
+    ],
+    "hackathon": [
+     "",
+     "plugins/champion-kit/skills/hackathon"
+    ],
+    "hosted": [
+     "",
+     "plugins/claude-security/skills/hosted"
+    ],
+    "access": [
+     "",
+     "external_plugins/discord/skills/access"
+    ],
+    "office-hours": [
+     "",
+     "plugins/champion-kit/skills/office-hours"
+    ],
+    "ci-review": [
+     "",
+     "plugins/claude-security/skills/ci-review"
+    ],
+    "build-mcpb": [
+     "",
+     "plugins/mcp-server-dev/skills/build-mcpb"
+    ],
+    "configure": [
+     "",
+     "external_plugins/discord/skills/configure"
+    ],
+    "cardputer-buddy": [
+     "",
+     "plugins/cwc-makers/skills/cardputer-buddy"
+    ],
+    "mcp-integration": [
+     "",
+     "plugins/plugin-dev/skills/mcp-integration"
+    ],
+    "plugin-settings": [
+     "",
+     "plugins/plugin-dev/skills/plugin-settings"
+    ],
+    "install-cli": [
+     "",
+     "plugins/claude-security/skills/install-cli"
+    ],
+    "math-olympiad": [
+     "",
+     "plugins/math-olympiad/skills/math-olympiad"
+    ],
+    "hook-development": [
+     "",
+     "plugins/plugin-dev/skills/hook-development"
+    ],
+    "plugin-structure": [
+     "",
+     "plugins/plugin-dev/skills/plugin-structure"
+    ],
+    "skill-creator": [
+     "",
+     "plugins/skill-creator/skills/skill-creator"
+    ],
+    "threat-model": [
+     "",
+     "plugins/claude-security/skills/threat-model"
+    ],
+    "example-skill": [
+     "",
+     "plugins/example-plugin/skills/example-skill"
+    ],
+    "build-mcp-app": [
+     "",
+     "plugins/mcp-server-dev/skills/build-mcp-app"
+    ],
+    "agent-development": [
+     "",
+     "plugins/plugin-dev/skills/agent-development"
+    ],
+    "skill-development": [
+     "",
+     "plugins/plugin-dev/skills/skill-development"
+    ],
+    "session-report": [
+     "",
+     "plugins/session-report/skills/session-report"
+    ],
+    "example-command": [
+     "",
+     "plugins/example-plugin/skills/example-command"
+    ],
+    "command-development": [
+     "",
+     "plugins/plugin-dev/skills/command-development"
+    ],
+    "claude-security": [
+     "",
+     "plugins/claude-security/skills/claude-security"
+    ],
+    "frontend-design": [
+     "",
+     "plugins/frontend-design/skills/frontend-design"
+    ],
+    "build-mcp-server": [
+     "",
+     "plugins/mcp-server-dev/skills/build-mcp-server"
+    ],
+    "project-artifact": [
+     "",
+     "plugins/project-artifact/skills/project-artifact"
+    ],
+    "onboarding": [
+     "",
+     "plugins/claude-for-manufacturing/skills/onboarding"
+    ],
+    "ncr-writeup": [
+     "",
+     "plugins/claude-for-manufacturing/skills/ncr-writeup"
+    ],
+    "quote-build": [
+     "",
+     "plugins/claude-for-manufacturing/skills/quote-build"
+    ],
+    "rfq-to-quote": [
+     "",
+     "plugins/claude-for-manufacturing/skills/rfq-to-quote"
+    ],
+    "claude-md-improver": [
+     "",
+     "plugins/claude-md-management/skills/claude-md-improver"
+    ],
+    "attack-surface-analysis": [
+     "",
+     "plugins/claude-security/skills/attack-surface-analysis"
+    ],
+    "root-cause-capa": [
+     "",
+     "plugins/claude-for-manufacturing/skills/root-cause-capa"
+    ],
+    "custom-connector": [
+     "",
+     "plugins/claude-for-manufacturing/skills/custom-connector"
+    ],
+    "data-consolidate": [
+     "",
+     "plugins/claude-for-manufacturing/skills/data-consolidate"
+    ],
+    "inspection-to-capa": [
+     "",
+     "plugins/claude-for-manufacturing/skills/inspection-to-capa"
+    ],
+    "trade-study-report": [
+     "",
+     "plugins/claude-for-manufacturing/skills/trade-study-report"
+    ],
+    "breakdown-diagnosis": [
+     "",
+     "plugins/claude-for-manufacturing/skills/breakdown-diagnosis"
+    ],
+    "morning-plant-pulse": [
+     "",
+     "plugins/claude-for-manufacturing/skills/morning-plant-pulse"
+    ],
+    "design-space-explore": [
+     "",
+     "plugins/claude-for-manufacturing/skills/design-space-explore"
+    ],
+    "claude-automation-recommender": [
+     "",
+     "plugins/claude-code-setup/skills/claude-automation-recommender"
+    ],
+    "supplier-quote-request": [
+     "",
+     "plugins/claude-for-manufacturing/skills/supplier-quote-request"
+    ],
+    "customer-inquiry-intake": [
+     "",
+     "plugins/claude-for-manufacturing/skills/customer-inquiry-intake"
+    ],
+    "daily-production-report": [
+     "",
+     "plugins/claude-for-manufacturing/skills/daily-production-report"
+    ],
+    "breakdown-to-next-report": [
+     "",
+     "plugins/claude-for-manufacturing/skills/breakdown-to-next-report"
+    ],
+    "supplier-escape-to-alternate-source": [
+     "",
+     "plugins/claude-for-manufacturing/skills/supplier-escape-to-alternate-source"
+    ]
+   }
+  },
+  "affaan-m/ECC": {
+   "release": {
+    "tag": "v2.2.3",
+    "day": "2026-10-01"
+   },
+   "folders": {
+    "ck": [
+     "",
+     "skills/ck"
+    ],
+    "seo": [
+     "",
+     "skills/seo"
+    ],
+    "taste": [
+     "",
+     "skills/taste"
+    ],
+    "x-api": [
+     "",
+     "skills/x-api"
+    ],
+    "council": [
+     "",
+     "skills/council"
+    ],
+    "leanrea": [
+     "",
+     "skills/leanrea"
+    ],
+    "ui-demo": [
+     "",
+     "skills/ui-demo"
+    ],
+    "uncloud": [
+     "",
+     "skills/uncloud"
+    ],
+    "videodb": [
+     "",
+     "skills/videodb"
+    ],
+    "dev-team": [
+     "",
+     "skills/dev-team"
+    ],
+    "devfleet": [
+     "",
+     "skills/devfleet"
+    ],
+    "benchmark": [
+     "",
+     "skills/benchmark"
+    ],
+    "blueprint": [
+     "",
+     "skills/blueprint"
+    ],
+    "code-tour": [
+     "",
+     "skills/code-tour"
+    ],
+    "config-gc": [
+     "",
+     "skills/config-gc"
+    ],
+    "crosspost": [
+     "",
+     "skills/crosspost"
+    ],
+    "ecc-guide": [
+     "",
+     "skills/ecc-guide"
+    ],
+    "email-ops": [
+     "",
+     "skills/email-ops"
+    ],
+    "gateguard": [
+     "",
+     "skills/gateguard"
+    ],
+    "i18n-sync": [
+     "",
+     "skills/i18n-sync"
+    ],
+    "repo-scan": [
+     "",
+     "skills/repo-scan"
+    ],
+    "ui-canvas": [
+     "",
+     "skills/ui-canvas"
+    ],
+    "ui-to-vue": [
+     "",
+     "skills/ui-to-vue"
+    ],
+    "agent-eval": [
+     "",
+     "skills/agent-eval"
+    ],
+    "agent-sort": [
+     "",
+     "skills/agent-sort"
+    ],
+    "agentic-os": [
+     "",
+     "skills/agentic-os"
+    ],
+    "api-design": [
+     "",
+     "skills/api-design"
+    ],
+    "browser-qa": [
+     "",
+     "skills/browser-qa"
+    ],
+    "django-tdd": [
+     "",
+     "skills/django-tdd"
+    ],
+    "exa-search": [
+     "",
+     "skills/exa-search"
+    ],
+    "github-ops": [
+     "",
+     "skills/github-ops"
+    ],
+    "growth-log": [
+     "",
+     "skills/growth-log"
+    ],
+    "token-card": [
+     "",
+     "skills/token-card"
+    ],
+    "bengali-nlp": [
+     "",
+     "skills/bengali-nlp"
+    ],
+    "brand-voice": [
+     "",
+     "skills/brand-voice"
+    ],
+    "bun-runtime": [
+     "",
+     "skills/bun-runtime"
+    ],
+    "cpp-testing": [
+     "",
+     "skills/cpp-testing"
+    ],
+    "e2e-testing": [
+     "",
+     "skills/e2e-testing"
+    ],
+    "ecc-recipes": [
+     "",
+     "skills/ecc-recipes"
+    ],
+    "ito-baskets": [
+     "",
+     "skills/ito-baskets"
+    ],
+    "ito-compute": [
+     "",
+     "skills/ito-compute"
+    ],
+    "laravel-tdd": [
+     "",
+     "skills/laravel-tdd"
+    ],
+    "manim-video": [
+     "",
+     "skills/manim-video"
+    ],
+    "plan-canvas": [
+     "",
+     "skills/plan-canvas"
+    ],
+    "quarkus-tdd": [
+     "",
+     "skills/quarkus-tdd"
+    ],
+    "skill-scout": [
+     "",
+     "skills/skill-scout"
+    ],
+    "canary-watch": [
+     "",
+     "skills/canary-watch"
+    ],
+    "eval-harness": [
+     "",
+     "skills/eval-harness"
+    ],
+    "fal-ai-media": [
+     "",
+     "skills/fal-ai-media"
+    ],
+    "git-workflow": [
+     "",
+     "skills/git-workflow"
+    ],
+    "ios-icon-gen": [
+     "",
+     "skills/ios-icon-gen"
+    ],
+    "issue-review": [
+     "",
+     "skills/issue-review"
+    ],
+    "ito-training": [
+     "",
+     "skills/ito-training"
+    ],
+    "jpa-patterns": [
+     "",
+     "skills/jpa-patterns"
+    ],
+    "messages-ops": [
+     "",
+     "skills/messages-ops"
+    ],
+    "mle-workflow": [
+     "",
+     "skills/mle-workflow"
+    ],
+    "perl-testing": [
+     "",
+     "skills/perl-testing"
+    ],
+    "product-lens": [
+     "",
+     "skills/product-lens"
+    ],
+    "research-ops": [
+     "",
+     "skills/research-ops"
+    ],
+    "rust-testing": [
+     "",
+     "skills/rust-testing"
+    ],
+    "safety-guard": [
+     "",
+     "skills/safety-guard"
+    ],
+    "santa-method": [
+     "",
+     "skills/santa-method"
+    ],
+    "search-first": [
+     "",
+     "skills/search-first"
+    ],
+    "skill-comply": [
+     "",
+     "skills/skill-comply"
+    ],
+    "tdd-workflow": [
+     "",
+     "skills/tdd-workflow"
+    ],
+    "team-builder": [
+     "",
+     "skills/team-builder"
+    ],
+    "terminal-ops": [
+     "",
+     "skills/terminal-ops"
+    ],
+    "vue-patterns": [
+     "",
+     "skills/vue-patterns"
+    ],
+    "accessibility": [
+     "",
+     "skills/accessibility"
+    ],
+    "change-impact": [
+     "",
+     "skills/change-impact"
+    ],
+    "clickhouse-io": [
+     "",
+     "skills/clickhouse-io"
+    ],
+    "config-health": [
+     "",
+     "skills/config-health"
+    ],
+    "configure-ecc": [
+     "",
+     "skills/configure-ecc"
+    ],
+    "cost-tracking": [
+     "",
+     "skills/cost-tracking"
+    ],
+    "deep-research": [
+     "",
+     "skills/deep-research"
+    ],
+    "delivery-gate": [
+     "",
+     "skills/delivery-gate"
+    ],
+    "design-system": [
+     "",
+     "skills/design-system"
+    ],
+    "django-celery": [
+     "",
+     "skills/django-celery"
+    ],
+    "frontend-a11y": [
+     "",
+     "skills/frontend-a11y"
+    ],
+    "godot-testing": [
+     "",
+     "skills/godot-testing"
+    ],
+    "hookify-rules": [
+     "",
+     "skills/hookify-rules"
+    ],
+    "ito-inference": [
+     "",
+     "skills/ito-inference"
+    ],
+    "knowledge-ops": [
+     "",
+     "skills/knowledge-ops"
+    ],
+    "nanoclaw-repl": [
+     "",
+     "skills/nanoclaw-repl"
+    ],
+    "orch-pipeline": [
+     "",
+     "skills/orch-pipeline"
+    ],
+    "perl-patterns": [
+     "",
+     "skills/perl-patterns"
+    ],
+    "perl-security": [
+     "",
+     "skills/perl-security"
+    ],
+    "react-testing": [
+     "",
+     "skills/react-testing"
+    ],
+    "rules-distill": [
+     "",
+     "skills/rules-distill"
+    ],
+    "rust-patterns": [
+     "",
+     "skills/rust-patterns"
+    ],
+    "security-scan": [
+     "",
+     "skills/security-scan"
+    ],
+    "video-editing": [
+     "",
+     "skills/video-editing"
+    ],
+    "vite-patterns": [
+     "",
+     "skills/vite-patterns"
+    ],
+    "codehealth-mcp": [
+     "",
+     "skills/codehealth-mcp"
+    ],
+    "content-engine": [
+     "",
+     "skills/content-engine"
+    ],
+    "context-budget": [
+     "",
+     "skills/context-budget"
+    ],
+    "contract-first": [
+     "",
+     "skills/contract-first"
+    ],
+    "csharp-testing": [
+     "",
+     "skills/csharp-testing"
+    ],
+    "dmux-workflows": [
+     "",
+     "skills/dmux-workflows"
+    ],
+    "error-handling": [
+     "",
+     "skills/error-handling"
+    ],
+    "fsharp-testing": [
+     "",
+     "skills/fsharp-testing"
+    ],
+    "godot-patterns": [
+     "",
+     "skills/godot-patterns"
+    ],
+    "golang-testing": [
+     "",
+     "skills/golang-testing"
+    ],
+    "hermes-imports": [
+     "",
+     "skills/hermes-imports"
+    ],
+    "kotlin-testing": [
+     "",
+     "skills/kotlin-testing"
+    ],
+    "mysql-patterns": [
+     "",
+     "skills/mysql-patterns"
+    ],
+    "nuxt4-patterns": [
+     "",
+     "skills/nuxt4-patterns"
+    ],
+    "orch-build-mvp": [
+     "",
+     "skills/orch-build-mvp"
+    ],
+    "python-testing": [
+     "",
+     "skills/python-testing"
+    ],
+    "rails-patterns": [
+     "",
+     "skills/rails-patterns"
+    ],
+    "rails-security": [
+     "",
+     "skills/rails-security"
+    ],
+    "react-patterns": [
+     "",
+     "skills/react-patterns"
+    ],
+    "redis-patterns": [
+     "",
+     "skills/redis-patterns"
+    ],
+    "springboot-tdd": [
+     "",
+     "skills/springboot-tdd"
+    ],
+    "unified-memory": [
+     "",
+     "skills/unified-memory"
+    ],
+    "article-writing": [
+     "",
+     "skills/article-writing"
+    ],
+    "brand-discovery": [
+     "",
+     "skills/brand-discovery"
+    ],
+    "django-patterns": [
+     "",
+     "skills/django-patterns"
+    ],
+    "django-security": [
+     "",
+     "skills/django-security"
+    ],
+    "docker-patterns": [
+     "",
+     "skills/docker-patterns"
+    ],
+    "docs-governance": [
+     "",
+     "skills/docs-governance"
+    ],
+    "dotnet-patterns": [
+     "",
+     "skills/dotnet-patterns"
+    ],
+    "frontend-slides": [
+     "",
+     "skills/frontend-slides"
+    ],
+    "golang-patterns": [
+     "",
+     "skills/golang-patterns"
+    ],
+    "kotlin-patterns": [
+     "",
+     "skills/kotlin-patterns"
+    ],
+    "market-research": [
+     "",
+     "skills/market-research"
+    ],
+    "motion-advanced": [
+     "",
+     "skills/motion-advanced"
+    ],
+    "motion-patterns": [
+     "",
+     "skills/motion-patterns"
+    ],
+    "nestjs-patterns": [
+     "",
+     "skills/nestjs-patterns"
+    ],
+    "orch-fix-defect": [
+     "",
+     "skills/orch-fix-defect"
+    ],
+    "prisma-patterns": [
+     "",
+     "skills/prisma-patterns"
+    ],
+    "python-patterns": [
+     "",
+     "skills/python-patterns"
+    ],
+    "roundhouse-x402": [
+     "",
+     "skills/roundhouse-x402"
+    ],
+    "security-review": [
+     "",
+     "skills/security-review"
+    ],
+    "skill-stocktake": [
+     "",
+     "skills/skill-stocktake"
+    ],
+    "story-lifecycle": [
+     "",
+     "skills/story-lifecycle"
+    ],
+    "terminal-opener": [
+     "",
+     "skills/terminal-opener"
+    ],
+    "autonomous-loops": [
+     "",
+     "skills/autonomous-loops"
+    ],
+    "backend-patterns": [
+     "",
+     "skills/backend-patterns"
+    ],
+    "click-path-audit": [
+     "",
+     "skills/click-path-audit"
+    ],
+    "coding-standards": [
+     "",
+     "skills/coding-standards"
+    ],
+    "fastapi-patterns": [
+     "",
+     "skills/fastapi-patterns"
+    ],
+    "hipaa-compliance": [
+     "",
+     "skills/hipaa-compliance"
+    ],
+    "jira-integration": [
+     "",
+     "skills/jira-integration"
+    ],
+    "laravel-patterns": [
+     "",
+     "skills/laravel-patterns"
+    ],
+    "laravel-security": [
+     "",
+     "skills/laravel-security"
+    ],
+    "mybatis-patterns": [
+     "",
+     "skills/mybatis-patterns"
+    ],
+    "nextjs-turbopack": [
+     "",
+     "skills/nextjs-turbopack"
+    ],
+    "nodejs-keccak256": [
+     "",
+     "skills/nodejs-keccak256"
+    ],
+    "orch-add-feature": [
+     "",
+     "skills/orch-add-feature"
+    ],
+    "orch-refine-code": [
+     "",
+     "skills/orch-refine-code"
+    ],
+    "plan-orchestrate": [
+     "",
+     "skills/plan-orchestrate"
+    ],
+    "platform-factory": [
+     "",
+     "skills/platform-factory"
+    ],
+    "production-audit": [
+     "",
+     "skills/production-audit"
+    ],
+    "project-flow-ops": [
+     "",
+     "skills/project-flow-ops"
+    ],
+    "prompt-optimizer": [
+     "",
+     "skills/prompt-optimizer"
+    ],
+    "pytorch-patterns": [
+     "",
+     "skills/pytorch-patterns"
+    ],
+    "quarkus-patterns": [
+     "",
+     "skills/quarkus-patterns"
+    ],
+    "quarkus-security": [
+     "",
+     "skills/quarkus-security"
+    ],
+    "social-publisher": [
+     "",
+     "skills/social-publisher"
+    ],
+    "swiftui-patterns": [
+     "",
+     "skills/swiftui-patterns"
+    ],
+    "tasteforge-video": [
+     "",
+     "skills/tasteforge-video"
+    ],
+    "angular-developer": [
+     "",
+     "skills/angular-developer"
+    ],
+    "dashboard-builder": [
+     "",
+     "skills/dashboard-builder"
+    ],
+    "defi-amm-security": [
+     "",
+     "skills/defi-amm-security"
+    ],
+    "flox-environments": [
+     "",
+     "skills/flox-environments"
+    ],
+    "frontend-patterns": [
+     "",
+     "skills/frontend-patterns"
+    ],
+    "gan-style-harness": [
+     "",
+     "skills/gan-style-harness"
+    ],
+    "investor-outreach": [
+     "",
+     "skills/investor-outreach"
+    ],
+    "lead-intelligence": [
+     "",
+     "skills/lead-intelligence"
+    ],
+    "loop-design-check": [
+     "",
+     "skills/loop-design-check"
+    ],
+    "module-governance": [
+     "",
+     "skills/module-governance"
+    ],
+    "module-regression": [
+     "",
+     "skills/module-regression"
+    ],
+    "postgres-patterns": [
+     "",
+     "skills/postgres-patterns"
+    ],
+    "react-performance": [
+     "",
+     "skills/react-performance"
+    ],
+    "skill-host-compat": [
+     "",
+     "skills/skill-host-compat"
+    ],
+    "strategic-compact": [
+     "",
+     "skills/strategic-compact"
+    ],
+    "taste-application": [
+     "",
+     "skills/taste-application"
+    ],
+    "verification-loop": [
+     "",
+     "skills/verification-loop"
+    ],
+    "agent-payment-x402": [
+     "",
+     "skills/agent-payment-x402"
+    ],
+    "cisco-ios-patterns": [
+     "",
+     "skills/cisco-ios-patterns"
+    ],
+    "data-scraper-agent": [
+     "",
+     "skills/data-scraper-agent"
+    ],
+    "energy-procurement": [
+     "",
+     "skills/energy-procurement"
+    ],
+    "evm-token-decimals": [
+     "",
+     "skills/evm-token-decimals"
+    ],
+    "homelab-pihole-dns": [
+     "",
+     "skills/homelab-pihole-dns"
+    ],
+    "investor-materials": [
+     "",
+     "skills/investor-materials"
+    ],
+    "marketing-campaign": [
+     "",
+     "skills/marketing-campaign"
+    ],
+    "motion-foundations": [
+     "",
+     "skills/motion-foundations"
+    ],
+    "product-capability": [
+     "",
+     "skills/product-capability"
+    ],
+    "taste-distillation": [
+     "",
+     "skills/taste-distillation"
+    ],
+    "terraform-patterns": [
+     "",
+     "skills/terraform-patterns"
+    ],
+    "test-collaboration": [
+     "",
+     "skills/test-collaboration"
+    ],
+    "visa-doc-translate": [
+     "",
+     "skills/visa-doc-translate"
+    ],
+    "ecc-council": [
+     "",
+     "pi/core/skills/ecc-council"
+    ],
+    "agentic-engineering": [
+     "",
+     "skills/agentic-engineering"
+    ],
+    "codebase-onboarding": [
+     "",
+     "skills/codebase-onboarding"
+    ],
+    "continuous-learning": [
+     "",
+     "skills/continuous-learning"
+    ],
+    "council-multi-model": [
+     "",
+     "skills/council-multi-model"
+    ],
+    "database-migrations": [
+     "",
+     "skills/database-migrations"
+    ],
+    "deployment-patterns": [
+     "",
+     "skills/deployment-patterns"
+    ],
+    "django-verification": [
+     "",
+     "skills/django-verification"
+    ],
+    "finance-billing-ops": [
+     "",
+     "skills/finance-billing-ops"
+    ],
+    "iterative-retrieval": [
+     "",
+     "skills/iterative-retrieval"
+    ],
+    "kubernetes-patterns": [
+     "",
+     "skills/kubernetes-patterns"
+    ],
+    "liquid-glass-design": [
+     "",
+     "skills/liquid-glass-design"
+    ],
+    "mcp-server-patterns": [
+     "",
+     "skills/mcp-server-patterns"
+    ],
+    "opensource-pipeline": [
+     "",
+     "skills/opensource-pipeline"
+    ],
+    "orch-change-feature": [
+     "",
+     "skills/orch-change-feature"
+    ],
+    "osint-investigation": [
+     "",
+     "skills/osint-investigation"
+    ],
+    "scientific-pkg-gget": [
+     "",
+     "skills/scientific-pkg-gget"
+    ],
+    "social-graph-ranker": [
+     "",
+     "skills/social-graph-ranker"
+    ],
+    "springboot-patterns": [
+     "",
+     "skills/springboot-patterns"
+    ],
+    "springboot-security": [
+     "",
+     "skills/springboot-security"
+    ],
+    "tinystruct-patterns": [
+     "",
+     "skills/tinystruct-patterns"
+    ],
+    "typescript-patterns": [
+     "",
+     "skills/typescript-patterns"
+    ],
+    "windows-desktop-e2e": [
+     "",
+     "skills/windows-desktop-e2e"
+    ],
+    "ai-first-engineering": [
+     "",
+     "skills/ai-first-engineering"
+    ],
+    "automation-audit-ops": [
+     "",
+     "skills/automation-audit-ops"
+    ],
+    "cpp-coding-standards": [
+     "",
+     "skills/cpp-coding-standards"
+    ],
+    "customer-billing-ops": [
+     "",
+     "skills/customer-billing-ops"
+    ],
+    "documentation-lookup": [
+     "",
+     "skills/documentation-lookup"
+    ],
+    "ecc-tools-cost-audit": [
+     "",
+     "skills/ecc-tools-cost-audit"
+    ],
+    "enterprise-agent-ops": [
+     "",
+     "skills/enterprise-agent-ops"
+    ],
+    "google-workspace-ops": [
+     "",
+     "skills/google-workspace-ops"
+    ],
+    "inherit-legacy-style": [
+     "",
+     "skills/inherit-legacy-style"
+    ],
+    "kotlin-ktor-patterns": [
+     "",
+     "skills/kotlin-ktor-patterns"
+    ],
+    "laravel-verification": [
+     "",
+     "skills/laravel-verification"
+    ],
+    "ml-adoption-playbook": [
+     "",
+     "skills/ml-adoption-playbook"
+    ],
+    "nasiko-control-plane": [
+     "",
+     "skills/nasiko-control-plane"
+    ],
+    "quarkus-verification": [
+     "",
+     "skills/quarkus-verification"
+    ],
+    "token-budget-advisor": [
+     "",
+     "skills/token-budget-advisor"
+    ],
+    "agent-self-evaluation": [
+     "",
+     "skills/agent-self-evaluation"
+    ],
+    "ai-regression-testing": [
+     "",
+     "skills/ai-regression-testing"
+    ],
+    "api-connector-builder": [
+     "",
+     "skills/api-connector-builder"
+    ],
+    "benchmark-methodology": [
+     "",
+     "skills/benchmark-methodology"
+    ],
+    "connections-optimizer": [
+     "",
+     "skills/connections-optimizer"
+    ],
+    "context-and-decisions": [
+     "",
+     "skills/context-and-decisions"
+    ],
+    "continuous-agent-loop": [
+     "",
+     "skills/continuous-agent-loop"
+    ],
+    "dart-flutter-patterns": [
+     "",
+     "skills/dart-flutter-patterns"
+    ],
+    "dynamic-workflow-mode": [
+     "",
+     "skills/dynamic-workflow-mode"
+    ],
+    "esign-field-placement": [
+     "",
+     "skills/esign-field-placement"
+    ],
+    "homelab-network-setup": [
+     "",
+     "skills/homelab-network-setup"
+    ],
+    "homelab-wireguard-vpn": [
+     "",
+     "skills/homelab-wireguard-vpn"
+    ],
+    "java-coding-standards": [
+     "",
+     "skills/java-coding-standards"
+    ],
+    "mcp-dependency-review": [
+     "",
+     "skills/mcp-dependency-review"
+    ],
+    "plankton-code-quality": [
+     "",
+     "skills/plankton-code-quality"
+    ],
+    "production-scheduling": [
+     "",
+     "skills/production-scheduling"
+    ],
+    "react-native-patterns": [
+     "",
+     "skills/react-native-patterns"
+    ],
+    "swift-concurrency-6-2": [
+     "",
+     "skills/swift-concurrency-6-2"
+    ],
+    "continuous-learning-v2": [
+     "",
+     "skills/continuous-learning-v2"
+    ],
+    "deepseek-harness-setup": [
+     "",
+     "skills/deepseek-harness-setup"
+    ],
+    "hexagonal-architecture": [
+     "",
+     "skills/hexagonal-architecture"
+    ],
+    "living-docs-governance": [
+     "",
+     "skills/living-docs-governance"
+    ],
+    "netmiko-ssh-automation": [
+     "",
+     "skills/netmiko-ssh-automation"
+    ],
+    "openclaw-persona-forge": [
+     "",
+     "skills/openclaw-persona-forge"
+    ],
+    "operator-approval-loop": [
+     "",
+     "skills/operator-approval-loop"
+    ],
+    "quality-nonconformance": [
+     "",
+     "skills/quality-nonconformance"
+    ],
+    "ralphinho-rfc-pipeline": [
+     "",
+     "skills/ralphinho-rfc-pipeline"
+    ],
+    "security-bounty-hunter": [
+     "",
+     "skills/security-bounty-hunter"
+    ],
+    "ecc-conventions": [
+     "",
+     ".agents/skills/ecc-conventions"
+    ],
+    "cost-aware-llm-pipeline": [
+     "",
+     "skills/cost-aware-llm-pipeline"
+    ],
+    "ecc-contribution-review": [
+     "",
+     "skills/ecc-contribution-review"
+    ],
+    "healthcare-emr-patterns": [
+     "",
+     "skills/healthcare-emr-patterns"
+    ],
+    "healthcare-eval-harness": [
+     "",
+     "skills/healthcare-eval-harness"
+    ],
+    "kotlin-coroutines-flows": [
+     "",
+     "skills/kotlin-coroutines-flows"
+    ],
+    "kotlin-exposed-patterns": [
+     "",
+     "skills/kotlin-exposed-patterns"
+    ],
+    "network-bgp-diagnostics": [
+     "",
+     "skills/network-bgp-diagnostics"
+    ],
+    "prompt-caching-strategy": [
+     "",
+     "skills/prompt-caching-strategy"
+    ],
+    "remotion-video-creation": [
+     "",
+     "skills/remotion-video-creation"
+    ],
+    "springboot-verification": [
+     "",
+     "skills/springboot-verification"
+    ],
+    "swift-actor-persistence": [
+     "",
+     "skills/swift-actor-persistence"
+    ],
+    "workspace-surface-audit": [
+     "",
+     "skills/workspace-surface-audit"
+    ],
+    "agent-architecture-audit": [
+     "",
+     "skills/agent-architecture-audit"
+    ],
+    "agent-security-hardening": [
+     "",
+     "skills/agent-security-hardening"
+    ],
+    "autonomous-agent-harness": [
+     "",
+     "skills/autonomous-agent-harness"
+    ],
+    "brownfield-retrospective": [
+     "",
+     "skills/brownfield-retrospective"
+    ],
+    "customs-trade-compliance": [
+     "",
+     "skills/customs-trade-compliance"
+    ],
+    "flutter-dart-code-review": [
+     "",
+     "skills/flutter-dart-code-review"
+    ],
+    "healthcare-cdss-patterns": [
+     "",
+     "skills/healthcare-cdss-patterns"
+    ],
+    "laravel-plugin-discovery": [
+     "",
+     "skills/laravel-plugin-discovery"
+    ],
+    "latency-critical-systems": [
+     "",
+     "skills/latency-critical-systems"
+    ],
+    "network-interface-health": [
+     "",
+     "skills/network-interface-health"
+    ],
+    "short-video-distribution": [
+     "",
+     "skills/short-video-distribution"
+    ],
+    "team-agent-orchestration": [
+     "",
+     "skills/team-agent-orchestration"
+    ],
+    "frontend-design-direction": [
+     "",
+     "skills/frontend-design-direction"
+    ],
+    "healthcare-phi-compliance": [
+     "",
+     "skills/healthcare-phi-compliance"
+    ],
+    "homelab-network-readiness": [
+     "",
+     "skills/homelab-network-readiness"
+    ],
+    "homelab-vlan-segmentation": [
+     "",
+     "skills/homelab-vlan-segmentation"
+    ],
+    "intent-driven-development": [
+     "",
+     "skills/intent-driven-development"
+    ],
+    "inventory-demand-planning": [
+     "",
+     "skills/inventory-demand-planning"
+    ],
+    "network-config-validation": [
+     "",
+     "skills/network-config-validation"
+    ],
+    "recsys-pipeline-architect": [
+     "",
+     "skills/recsys-pipeline-architect"
+    ],
+    "recursive-decision-ledger": [
+     "",
+     "skills/recursive-decision-ledger"
+    ],
+    "returns-reverse-logistics": [
+     "",
+     "skills/returns-reverse-logistics"
+    ],
+    "swift-protocol-di-testing": [
+     "",
+     "skills/swift-protocol-di-testing"
+    ],
+    "unified-notifications-ops": [
+     "",
+     "skills/unified-notifications-ops"
+    ],
+    "agent-harness-construction": [
+     "",
+     "skills/agent-harness-construction"
+    ],
+    "android-clean-architecture": [
+     "",
+     "skills/android-clean-architecture"
+    ],
+    "content-hash-cache-pattern": [
+     "",
+     "skills/content-hash-cache-pattern"
+    ],
+    "conventional-commit-review": [
+     "",
+     "skills/conventional-commit-review"
+    ],
+    "llm-trading-agent-security": [
+     "",
+     "skills/llm-trading-agent-security"
+    ],
+    "mailtrap-email-integration": [
+     "",
+     "skills/mailtrap-email-integration"
+    ],
+    "master-agreement-generator": [
+     "",
+     "skills/master-agreement-generator"
+    ],
+    "benchmark-optimization-loop": [
+     "",
+     "skills/benchmark-optimization-loop"
+    ],
+    "data-throughput-accelerator": [
+     "",
+     "skills/data-throughput-accelerator"
+    ],
+    "foundation-models-on-device": [
+     "",
+     "skills/foundation-models-on-device"
+    ],
+    "generating-python-installer": [
+     "",
+     "skills/generating-python-installer"
+    ],
+    "make-interfaces-feel-better": [
+     "",
+     "skills/make-interfaces-feel-better"
+    ],
+    "yoruba-localization-testing": [
+     "",
+     "skills/yoruba-localization-testing"
+    ],
+    "competitive-report-structure": [
+     "",
+     "skills/competitive-report-structure"
+    ],
+    "nutrient-document-processing": [
+     "",
+     "skills/nutrient-document-processing"
+    ],
+    "parallel-execution-optimizer": [
+     "",
+     "skills/parallel-execution-optimizer"
+    ],
+    "regex-vs-llm-structured-text": [
+     "",
+     "skills/regex-vs-llm-structured-text"
+    ],
+    "scientific-db-uspto-database": [
+     "",
+     "skills/scientific-db-uspto-database"
+    ],
+    "agent-introspection-debugging": [
+     "",
+     "skills/agent-introspection-debugging"
+    ],
+    "architecture-decision-records": [
+     "",
+     "skills/architecture-decision-records"
+    ],
+    "competitive-platform-analysis": [
+     "",
+     "skills/competitive-platform-analysis"
+    ],
+    "prediction-market-risk-review": [
+     "",
+     "skills/prediction-market-risk-review"
+    ],
+    "scientific-db-pubmed-database": [
+     "",
+     "skills/scientific-db-pubmed-database"
+    ],
+    "compose-multiplatform-patterns": [
+     "",
+     "skills/compose-multiplatform-patterns"
+    ],
+    "logistics-exception-management": [
+     "",
+     "skills/logistics-exception-management"
+    ],
+    "web-perimeter-owasp-2025-audit": [
+     "",
+     "skills/web-perimeter-owasp-2025-audit"
+    ],
+    "blender-motion-state-inspection": [
+     "",
+     "skills/blender-motion-state-inspection"
+    ],
+    "carrier-relationship-management": [
+     "",
+     "skills/carrier-relationship-management"
+    ],
+    "counterparty-channel-discipline": [
+     "",
+     "skills/counterparty-channel-discipline"
+    ],
+    "scientific-db-openalex-database": [
+     "",
+     "skills/scientific-db-openalex-database"
+    ],
+    "agent-runtime-gateway-smoke-test": [
+     "",
+     "skills/agent-runtime-gateway-smoke-test"
+    ],
+    "prediction-market-oracle-research": [
+     "",
+     "skills/prediction-market-oracle-research"
+    ],
+    "project-guidelines-example": [
+     "",
+     "docs/ja-JP/skills/project-guidelines-example"
+    ],
+    "scientific-thinking-literature-review": [
+     "",
+     "skills/scientific-thinking-literature-review"
+    ],
+    "scientific-thinking-scholar-evaluation": [
+     "",
+     "skills/scientific-thinking-scholar-evaluation"
+    ]
+   }
+  }
+ },
+ "failed": []
+}
