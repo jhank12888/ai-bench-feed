@@ -1,5 +1,6 @@
 // Daily check of the skill repos the dashboard lists. Writes skills.json: dates, release tags and skill folder names.
 // The list is read from the dashboard's public skills-data.js (argument 1 may be a local file instead). No verdicts.
+// A push to this file, or the "Run workflow" button, runs the check at once.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import vm from 'node:vm';
 import { buildFeed } from './skills-lib.mjs';
