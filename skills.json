@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T06:57:07.745Z",
+ "at": "2026-12-13T01:35:33.064Z",
  "rows": {
   "https://github.com/mattpocock/skills/blob/main/skills/in-progress/chief-of-staff/SKILL.md": {
    "day": "2026-11-24",
@@ -30,11 +30,11 @@
    "path": ""
   },
   "https://github.com/thedotmack/claude-mem": {
-   "day": "2026-12-11",
+   "day": "2026-12-12",
    "path": ""
   },
   "https://github.com/pbakaus/impeccable": {
-   "day": "2026-12-11",
+   "day": "2026-12-12",
    "path": ""
   },
   "https://github.com/rebelytics/one-skill-to-rule-them-all": {
@@ -54,7 +54,7 @@
    "path": ""
   },
   "https://github.com/DietrichGebert/ponytail": {
-   "day": "2026-12-11",
+   "day": "2026-12-12",
    "path": ""
   },
   "https://github.com/heydamir/unslop": {
@@ -66,7 +66,7 @@
    "path": ""
   },
   "https://github.com/Panniantong/Agent-Reach": {
-   "day": "2026-11-24",
+   "day": "2026-12-12",
    "path": ""
   },
   "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-code-setup/README.md": {
@@ -576,8 +576,8 @@
   },
   "thedotmack/claude-mem": {
    "release": {
-    "tag": "v17.3.7",
-    "day": "2026-12-11"
+    "tag": "v17.4.0",
+    "day": "2026-12-12"
    },
    "folders": {
     "openclaw": [
@@ -727,6 +727,10 @@
     "dashboard-chat-best-practices": [
      "",
      "integrations/eve/template/.agents/skills/dashboard-chat-best-practices"
+    ],
+    "codex-setup": [
+     "2026-12-12",
+     "plugin/skills/codex-setup"
     ]
    }
   },
@@ -924,8 +928,8 @@
   },
   "Panniantong/Agent-Reach": {
    "release": {
-    "tag": "v1.6.1",
-    "day": "2026-11-01"
+    "tag": "v1.6.2",
+    "day": "2026-12-12"
    },
    "folders": {
     "skill": [
