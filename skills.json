@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T01:35:33.064Z",
+ "at": "2026-12-14T01:22:06.527Z",
  "rows": {
   "https://github.com/mattpocock/skills/blob/main/skills/in-progress/chief-of-staff/SKILL.md": {
    "day": "2026-11-24",
@@ -18,7 +18,7 @@
    "path": "skills/marketing-psychology"
   },
   "https://github.com/mvanhorn/last30days-skill": {
-   "day": "2026-12-11",
+   "day": "2026-12-12",
    "path": ""
   },
   "https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md": {
@@ -30,11 +30,11 @@
    "path": ""
   },
   "https://github.com/thedotmack/claude-mem": {
-   "day": "2026-12-12",
+   "day": "2026-12-13",
    "path": ""
   },
   "https://github.com/pbakaus/impeccable": {
-   "day": "2026-12-12",
+   "day": "2026-12-13",
    "path": ""
   },
   "https://github.com/rebelytics/one-skill-to-rule-them-all": {
@@ -46,7 +46,7 @@
    "path": ""
   },
   "https://github.com/Graphify-Labs/graphify": {
-   "day": "2026-12-12",
+   "day": "2026-12-13",
    "path": ""
   },
   "https://github.com/microsoft/TokenEconomizer": {
@@ -576,8 +576,8 @@
   },
   "thedotmack/claude-mem": {
    "release": {
-    "tag": "v17.4.0",
-    "day": "2026-12-12"
+    "tag": "v17.4.1",
+    "day": "2026-12-13"
    },
    "folders": {
     "openclaw": [
@@ -736,8 +736,8 @@
   },
   "pbakaus/impeccable": {
    "release": {
-    "tag": "engine-v0.1.46",
-    "day": "2026-12-11"
+    "tag": "engine-v0.1.49",
+    "day": "2026-12-13"
    },
    "folders": {
     "impeccable": [
@@ -771,8 +771,8 @@
   },
   "Graphify-Labs/graphify": {
    "release": {
-    "tag": "v0.9.129",
-    "day": "2026-12-08"
+    "tag": "v0.9.130",
+    "day": "2026-12-13"
    },
    "folders": {
     "graphify": [
