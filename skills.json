@@ -1,12 +1,12 @@
 {
- "at": "2026-12-14T01:22:06.527Z",
+ "at": "2026-12-15T07:05:26.496Z",
  "rows": {
   "https://github.com/mattpocock/skills/blob/main/skills/in-progress/chief-of-staff/SKILL.md": {
    "day": "2026-11-24",
    "path": "skills/in-progress/chief-of-staff"
   },
   "https://github.com/mattpocock/skills/blob/main/skills/productivity/teach/SKILL.md": {
-   "day": "2026-12-06",
+   "day": "2026-12-14",
    "path": "skills/productivity/teach"
   },
   "https://github.com/wheresryan22/anatomy": {
@@ -18,11 +18,11 @@
    "path": "skills/marketing-psychology"
   },
   "https://github.com/mvanhorn/last30days-skill": {
-   "day": "2026-12-12",
+   "day": "2026-12-14",
    "path": ""
   },
   "https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md": {
-   "day": "2026-07-10",
+   "day": "2026-12-14",
    "path": "skills/find-skills"
   },
   "https://github.com/obra/superpowers": {
@@ -30,15 +30,15 @@
    "path": ""
   },
   "https://github.com/thedotmack/claude-mem": {
-   "day": "2026-12-13",
+   "day": "2026-12-15",
    "path": ""
   },
   "https://github.com/pbakaus/impeccable": {
-   "day": "2026-12-13",
+   "day": "2026-12-14",
    "path": ""
   },
   "https://github.com/rebelytics/one-skill-to-rule-them-all": {
-   "day": "2026-12-04",
+   "day": "2026-12-14",
    "path": ""
   },
   "https://github.com/tashfeenahmed/freellmapi": {
@@ -54,7 +54,7 @@
    "path": ""
   },
   "https://github.com/DietrichGebert/ponytail": {
-   "day": "2026-12-12",
+   "day": "2026-12-14",
    "path": ""
   },
   "https://github.com/heydamir/unslop": {
@@ -74,7 +74,7 @@
    "path": "plugins/claude-code-setup"
   },
   "https://github.com/affaan-m/ECC": {
-   "day": "2026-11-19",
+   "day": "2026-12-15",
    "path": ""
   }
  },
@@ -256,8 +256,8 @@
   },
   "coreyhaines31/marketingskills": {
    "release": {
-    "tag": "v2.14.59",
-    "day": "2026-12-10"
+    "tag": "v2.14.63",
+    "day": "2026-12-14"
    },
    "folders": {
     "ads": [
@@ -488,8 +488,8 @@
   },
   "vercel-labs/skills": {
    "release": {
-    "tag": "v1.10.1",
-    "day": "2026-12-03"
+    "tag": "v1.11.0",
+    "day": "2026-12-14"
    },
    "folders": {
     "find-skills": [
@@ -576,10 +576,14 @@
   },
   "thedotmack/claude-mem": {
    "release": {
-    "tag": "v17.4.1",
-    "day": "2026-12-13"
+    "tag": "v17.9.0",
+    "day": "2026-12-14"
    },
    "folders": {
+    "2026": [
+     "2026-12-15",
+     "plugin/skills/2026"
+    ],
     "openclaw": [
      "",
      "openclaw"
@@ -731,13 +735,17 @@
     "codex-setup": [
      "2026-12-12",
      "plugin/skills/codex-setup"
+    ],
+    "set-mode": [
+     "2026-12-15",
+     "plugin/skills/set-mode"
     ]
    }
   },
   "pbakaus/impeccable": {
    "release": {
-    "tag": "engine-v0.1.49",
-    "day": "2026-12-13"
+    "tag": "engine-v0.1.52",
+    "day": "2026-12-14"
    },
    "folders": {
     "impeccable": [
@@ -752,8 +760,8 @@
   },
   "rebelytics/one-skill-to-rule-them-all": {
    "release": {
-    "tag": "v3.14.0",
-    "day": "2026-12-04"
+    "tag": "v3.15.0",
+    "day": "2026-12-14"
    },
    "folders": {
     "task-observer": [
