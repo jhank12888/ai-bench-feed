@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T00:55:49.929Z",
+ "at": "2026-12-15T06:40:20.716Z",
  "source": "Epoch AI, Capabilities & benchmarking (epoch.ai/benchmarks), CC BY 4.0",
  "benches": [
   {
@@ -43,10 +43,10 @@
      "released": "2026-11-12"
     },
     {
-     "model": "gemini-4-carbon",
-     "org": "Google DeepMind",
+     "model": "gpt-6.3-astra",
+     "org": "OpenAI",
      "score": 96.5,
-     "released": "2026-11-10"
+     "released": "2026-12-11"
     }
    ]
   },
