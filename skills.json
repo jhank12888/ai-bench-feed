@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T04:32:59.132Z",
+ "at": "2026-12-16T19:39:21.586Z",
  "rows": {
   "https://github.com/mattpocock/skills/blob/main/skills/in-progress/chief-of-staff/SKILL.md": {
    "day": "2026-12-15",
@@ -30,11 +30,11 @@
    "path": ""
   },
   "https://github.com/thedotmack/claude-mem": {
-   "day": "2026-12-15",
+   "day": "2026-12-16",
    "path": ""
   },
   "https://github.com/pbakaus/impeccable": {
-   "day": "2026-12-15",
+   "day": "2026-12-16",
    "path": ""
   },
   "https://github.com/rebelytics/one-skill-to-rule-them-all": {
@@ -42,7 +42,7 @@
    "path": ""
   },
   "https://github.com/tashfeenahmed/freellmapi": {
-   "day": "2026-12-15",
+   "day": "2026-12-16",
    "path": ""
   },
   "https://github.com/Graphify-Labs/graphify": {
@@ -50,7 +50,7 @@
    "path": ""
   },
   "https://github.com/microsoft/TokenEconomizer": {
-   "day": "2026-12-15",
+   "day": "2026-12-16",
    "path": ""
   },
   "https://github.com/DietrichGebert/ponytail": {
@@ -62,7 +62,7 @@
    "path": ""
   },
   "https://github.com/google-labs-code/stitch-skills": {
-   "day": "2026-12-15",
+   "day": "2026-12-16",
    "path": ""
   },
   "https://github.com/Panniantong/Agent-Reach": {
@@ -580,8 +580,8 @@
   },
   "thedotmack/claude-mem": {
    "release": {
-    "tag": "v17.11.0",
-    "day": "2026-12-15"
+    "tag": "v17.12.0",
+    "day": "2026-12-16"
    },
    "folders": {
     "2026": [
@@ -752,8 +752,8 @@
   },
   "pbakaus/impeccable": {
    "release": {
-    "tag": "ext-v1.5.5",
-    "day": "2026-12-15"
+    "tag": "loop-v0.3.1",
+    "day": "2026-12-16"
    },
    "folders": {
     "impeccable": [
@@ -780,8 +780,8 @@
   },
   "tashfeenahmed/freellmapi": {
    "release": {
-    "tag": "v0.16.73",
-    "day": "2026-12-15"
+    "tag": "v0.16.74",
+    "day": "2026-12-16"
    },
    "folders": {}
   },
@@ -822,6 +822,10 @@
     "microskills": [
      "",
      "plugin/codex-skills/microskills"
+    ],
+    "feedback": [
+     "2026-12-16",
+     "plugin/codex-skills/feedback"
     ]
    }
   },
