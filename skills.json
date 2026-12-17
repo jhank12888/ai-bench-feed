@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T19:39:21.586Z",
+ "at": "2026-12-17T16:04:30.901Z",
  "rows": {
   "https://github.com/mattpocock/skills/blob/main/skills/in-progress/chief-of-staff/SKILL.md": {
    "day": "2026-12-15",
@@ -30,11 +30,11 @@
    "path": ""
   },
   "https://github.com/thedotmack/claude-mem": {
-   "day": "2026-12-16",
+   "day": "2026-12-17",
    "path": ""
   },
   "https://github.com/pbakaus/impeccable": {
-   "day": "2026-12-16",
+   "day": "2026-12-17",
    "path": ""
   },
   "https://github.com/rebelytics/one-skill-to-rule-them-all": {
@@ -42,15 +42,15 @@
    "path": ""
   },
   "https://github.com/tashfeenahmed/freellmapi": {
-   "day": "2026-12-16",
+   "day": "2026-12-17",
    "path": ""
   },
   "https://github.com/Graphify-Labs/graphify": {
-   "day": "2026-12-13",
+   "day": "2026-12-16",
    "path": ""
   },
   "https://github.com/microsoft/TokenEconomizer": {
-   "day": "2026-12-16",
+   "day": "2026-12-17",
    "path": ""
   },
   "https://github.com/DietrichGebert/ponytail": {
@@ -74,7 +74,7 @@
    "path": "plugins/claude-code-setup"
   },
   "https://github.com/affaan-m/ECC": {
-   "day": "2026-12-15",
+   "day": "2026-12-17",
    "path": ""
   }
  },
@@ -580,7 +580,7 @@
   },
   "thedotmack/claude-mem": {
    "release": {
-    "tag": "v17.12.0",
+    "tag": "v17.13.0",
     "day": "2026-12-16"
    },
    "folders": {
@@ -752,7 +752,7 @@
   },
   "pbakaus/impeccable": {
    "release": {
-    "tag": "loop-v0.3.1",
+    "tag": "engine-v0.1.54",
     "day": "2026-12-16"
    },
    "folders": {
@@ -780,8 +780,8 @@
   },
   "tashfeenahmed/freellmapi": {
    "release": {
-    "tag": "v0.16.74",
-    "day": "2026-12-16"
+    "tag": "v0.16.76",
+    "day": "2026-12-17"
    },
    "folders": {}
   },
