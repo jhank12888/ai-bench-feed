@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T16:04:30.901Z",
+ "at": "2026-12-18T15:57:08.778Z",
  "rows": {
   "https://github.com/mattpocock/skills/blob/main/skills/in-progress/chief-of-staff/SKILL.md": {
    "day": "2026-12-15",
@@ -18,7 +18,7 @@
    "path": "skills/marketing-psychology"
   },
   "https://github.com/mvanhorn/last30days-skill": {
-   "day": "2026-12-15",
+   "day": "2026-12-18",
    "path": ""
   },
   "https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md": {
@@ -30,7 +30,7 @@
    "path": ""
   },
   "https://github.com/thedotmack/claude-mem": {
-   "day": "2026-12-17",
+   "day": "2026-12-18",
    "path": ""
   },
   "https://github.com/pbakaus/impeccable": {
@@ -38,19 +38,19 @@
    "path": ""
   },
   "https://github.com/rebelytics/one-skill-to-rule-them-all": {
-   "day": "2026-12-15",
+   "day": "2026-12-18",
    "path": ""
   },
   "https://github.com/tashfeenahmed/freellmapi": {
-   "day": "2026-12-17",
+   "day": "2026-12-18",
    "path": ""
   },
   "https://github.com/Graphify-Labs/graphify": {
-   "day": "2026-12-16",
+   "day": "2026-12-18",
    "path": ""
   },
   "https://github.com/microsoft/TokenEconomizer": {
-   "day": "2026-12-17",
+   "day": "2026-12-18",
    "path": ""
   },
   "https://github.com/DietrichGebert/ponytail": {
@@ -58,7 +58,7 @@
    "path": ""
   },
   "https://github.com/heydamir/unslop": {
-   "day": "2026-12-11",
+   "day": "2026-12-18",
    "path": ""
   },
   "https://github.com/google-labs-code/stitch-skills": {
@@ -74,7 +74,7 @@
    "path": "plugins/claude-code-setup"
   },
   "https://github.com/affaan-m/ECC": {
-   "day": "2026-12-17",
+   "day": "2026-12-18",
    "path": ""
   }
  },
@@ -260,8 +260,8 @@
   },
   "coreyhaines31/marketingskills": {
    "release": {
-    "tag": "v2.14.63",
-    "day": "2026-12-14"
+    "tag": "v2.14.64",
+    "day": "2026-12-17"
    },
    "folders": {
     "ads": [
@@ -480,8 +480,8 @@
   },
   "mvanhorn/last30days-skill": {
    "release": {
-    "tag": "v4.10.0",
-    "day": "2026-12-09"
+    "tag": "v5.0.1",
+    "day": "2026-12-18"
    },
    "folders": {
     "last30days": [
@@ -752,8 +752,8 @@
   },
   "pbakaus/impeccable": {
    "release": {
-    "tag": "engine-v0.1.54",
-    "day": "2026-12-16"
+    "tag": "ext-v1.5.6",
+    "day": "2026-12-17"
    },
    "folders": {
     "impeccable": [
@@ -780,15 +780,15 @@
   },
   "tashfeenahmed/freellmapi": {
    "release": {
-    "tag": "v0.16.76",
-    "day": "2026-12-17"
+    "tag": "v0.16.77",
+    "day": "2026-12-18"
    },
    "folders": {}
   },
   "Graphify-Labs/graphify": {
    "release": {
-    "tag": "v0.9.130",
-    "day": "2026-12-13"
+    "tag": "v0.9.131",
+    "day": "2026-12-18"
    },
    "folders": {
     "graphify": [
@@ -2524,6 +2524,10 @@
     "scientific-thinking-scholar-evaluation": [
      "",
      "skills/scientific-thinking-scholar-evaluation"
+    ],
+    "metric-reconciliation": [
+     "2026-12-18",
+     "skills/metric-reconciliation"
     ]
    }
   }
