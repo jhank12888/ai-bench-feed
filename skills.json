@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T15:27:34.495Z",
+ "at": "2026-12-21T19:28:18.234Z",
  "rows": {
   "https://github.com/mattpocock/skills/blob/main/skills/in-progress/chief-of-staff/SKILL.md": {
    "day": "2026-12-15",
@@ -18,11 +18,11 @@
    "path": "skills/marketing-psychology"
   },
   "https://github.com/mvanhorn/last30days-skill": {
-   "day": "2026-12-19",
+   "day": "2026-12-21",
    "path": ""
   },
   "https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md": {
-   "day": "2026-12-14",
+   "day": "2026-12-20",
    "path": "skills/find-skills"
   },
   "https://github.com/obra/superpowers": {
@@ -30,11 +30,11 @@
    "path": ""
   },
   "https://github.com/thedotmack/claude-mem": {
-   "day": "2026-12-20",
+   "day": "2026-12-21",
    "path": ""
   },
   "https://github.com/pbakaus/impeccable": {
-   "day": "2026-12-20",
+   "day": "2026-12-21",
    "path": ""
   },
   "https://github.com/rebelytics/one-skill-to-rule-them-all": {
@@ -42,11 +42,11 @@
    "path": ""
   },
   "https://github.com/tashfeenahmed/freellmapi": {
-   "day": "2026-12-20",
+   "day": "2026-12-21",
    "path": ""
   },
   "https://github.com/Graphify-Labs/graphify": {
-   "day": "2026-12-18",
+   "day": "2026-12-20",
    "path": ""
   },
   "https://github.com/microsoft/TokenEconomizer": {
@@ -62,11 +62,11 @@
    "path": ""
   },
   "https://github.com/google-labs-code/stitch-skills": {
-   "day": "2026-12-16",
+   "day": "2026-12-21",
    "path": ""
   },
   "https://github.com/Panniantong/Agent-Reach": {
-   "day": "2026-12-12",
+   "day": "2026-12-21",
    "path": ""
   },
   "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-code-setup/README.md": {
@@ -74,7 +74,7 @@
    "path": "plugins/claude-code-setup"
   },
   "https://github.com/affaan-m/ECC": {
-   "day": "2026-12-20",
+   "day": "2026-12-21",
    "path": ""
   }
  },
@@ -480,8 +480,8 @@
   },
   "mvanhorn/last30days-skill": {
    "release": {
-    "tag": "v5.1.0",
-    "day": "2026-12-19"
+    "tag": "v5.1.2",
+    "day": "2026-12-21"
    },
    "folders": {
     "last30days": [
@@ -492,8 +492,8 @@
   },
   "vercel-labs/skills": {
    "release": {
-    "tag": "v1.11.0",
-    "day": "2026-12-14"
+    "tag": "v1.12.1",
+    "day": "2026-12-20"
    },
    "folders": {
     "find-skills": [
@@ -580,8 +580,8 @@
   },
   "thedotmack/claude-mem": {
    "release": {
-    "tag": "v17.16.1",
-    "day": "2026-12-20"
+    "tag": "v17.18.0",
+    "day": "2026-12-21"
    },
    "folders": {
     "2026": [
@@ -756,8 +756,8 @@
   },
   "pbakaus/impeccable": {
    "release": {
-    "tag": "loop-v0.3.2",
-    "day": "2026-12-19"
+    "tag": "engine-v0.1.55",
+    "day": "2026-12-21"
    },
    "folders": {
     "impeccable": [
@@ -784,15 +784,15 @@
   },
   "tashfeenahmed/freellmapi": {
    "release": {
-    "tag": "v0.16.79",
-    "day": "2026-12-20"
+    "tag": "v0.16.80",
+    "day": "2026-12-21"
    },
    "folders": {}
   },
   "Graphify-Labs/graphify": {
    "release": {
-    "tag": "v0.9.131",
-    "day": "2026-12-18"
+    "tag": "v0.9.132",
+    "day": "2026-12-20"
    },
    "folders": {
     "graphify": [
