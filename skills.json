@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T19:28:18.234Z",
+ "at": "2026-12-22T17:15:20.178Z",
  "rows": {
   "https://github.com/mattpocock/skills/blob/main/skills/in-progress/chief-of-staff/SKILL.md": {
    "day": "2026-12-15",
@@ -22,7 +22,7 @@
    "path": ""
   },
   "https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md": {
-   "day": "2026-12-20",
+   "day": "2026-12-21",
    "path": "skills/find-skills"
   },
   "https://github.com/obra/superpowers": {
@@ -30,11 +30,11 @@
    "path": ""
   },
   "https://github.com/thedotmack/claude-mem": {
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "path": ""
   },
   "https://github.com/pbakaus/impeccable": {
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "path": ""
   },
   "https://github.com/rebelytics/one-skill-to-rule-them-all": {
@@ -42,7 +42,7 @@
    "path": ""
   },
   "https://github.com/tashfeenahmed/freellmapi": {
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "path": ""
   },
   "https://github.com/Graphify-Labs/graphify": {
@@ -66,7 +66,7 @@
    "path": ""
   },
   "https://github.com/Panniantong/Agent-Reach": {
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "path": ""
   },
   "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-code-setup/README.md": {
@@ -74,7 +74,7 @@
    "path": "plugins/claude-code-setup"
   },
   "https://github.com/affaan-m/ECC": {
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "path": ""
   }
  },
@@ -260,8 +260,8 @@
   },
   "coreyhaines31/marketingskills": {
    "release": {
-    "tag": "v2.14.64",
-    "day": "2026-12-17"
+    "tag": "v2.14.65",
+    "day": "2026-12-21"
    },
    "folders": {
     "ads": [
@@ -492,8 +492,8 @@
   },
   "vercel-labs/skills": {
    "release": {
-    "tag": "v1.12.1",
-    "day": "2026-12-20"
+    "tag": "v1.12.2",
+    "day": "2026-12-22"
    },
    "folders": {
     "find-skills": [
@@ -580,7 +580,7 @@
   },
   "thedotmack/claude-mem": {
    "release": {
-    "tag": "v17.18.0",
+    "tag": "v17.18.1",
     "day": "2026-12-21"
    },
    "folders": {
@@ -756,7 +756,7 @@
   },
   "pbakaus/impeccable": {
    "release": {
-    "tag": "engine-v0.1.55",
+    "tag": "skill-v4.13.20",
     "day": "2026-12-21"
    },
    "folders": {
@@ -784,8 +784,8 @@
   },
   "tashfeenahmed/freellmapi": {
    "release": {
-    "tag": "v0.16.80",
-    "day": "2026-12-21"
+    "tag": "v0.16.81",
+    "day": "2026-12-22"
    },
    "folders": {}
   },
@@ -952,8 +952,8 @@
   },
   "Panniantong/Agent-Reach": {
    "release": {
-    "tag": "v1.6.2",
-    "day": "2026-12-12"
+    "tag": "v1.6.3",
+    "day": "2026-12-22"
    },
    "folders": {
     "skill": [
