@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T16:51:45.967Z",
+ "at": "2026-12-25T16:51:43.945Z",
  "rows": {
   "https://github.com/mattpocock/skills/blob/main/skills/in-progress/chief-of-staff/SKILL.md": {
    "day": "2026-12-15",
@@ -30,11 +30,11 @@
    "path": ""
   },
   "https://github.com/thedotmack/claude-mem": {
-   "day": "2026-12-24",
+   "day": "2026-12-25",
    "path": ""
   },
   "https://github.com/pbakaus/impeccable": {
-   "day": "2026-12-24",
+   "day": "2026-12-25",
    "path": ""
   },
   "https://github.com/rebelytics/one-skill-to-rule-them-all": {
@@ -42,7 +42,7 @@
    "path": ""
   },
   "https://github.com/tashfeenahmed/freellmapi": {
-   "day": "2026-12-24",
+   "day": "2026-12-25",
    "path": ""
   },
   "https://github.com/Graphify-Labs/graphify": {
@@ -580,7 +580,7 @@
   },
   "thedotmack/claude-mem": {
    "release": {
-    "tag": "v17.20.2",
+    "tag": "v17.20.5",
     "day": "2026-12-24"
    },
    "folders": {
@@ -768,8 +768,8 @@
   },
   "pbakaus/impeccable": {
    "release": {
-    "tag": "skill-v4.13.20",
-    "day": "2026-12-21"
+    "tag": "skill-v4.13.21",
+    "day": "2026-12-24"
    },
    "folders": {
     "impeccable": [
@@ -796,8 +796,8 @@
   },
   "tashfeenahmed/freellmapi": {
    "release": {
-    "tag": "v0.16.84",
-    "day": "2026-12-23"
+    "tag": "v0.16.86",
+    "day": "2026-12-25"
    },
    "folders": {}
   },
