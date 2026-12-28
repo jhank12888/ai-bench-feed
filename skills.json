@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T16:38:23.722Z",
+ "at": "2026-12-28T20:20:28.040Z",
  "rows": {
   "https://github.com/mattpocock/skills/blob/main/skills/in-progress/chief-of-staff/SKILL.md": {
    "day": "2026-12-15",
@@ -30,11 +30,11 @@
    "path": ""
   },
   "https://github.com/thedotmack/claude-mem": {
-   "day": "2026-12-27",
+   "day": "2026-12-28",
    "path": ""
   },
   "https://github.com/pbakaus/impeccable": {
-   "day": "2026-12-26",
+   "day": "2026-12-28",
    "path": ""
   },
   "https://github.com/rebelytics/one-skill-to-rule-them-all": {
@@ -42,11 +42,11 @@
    "path": ""
   },
   "https://github.com/tashfeenahmed/freellmapi": {
-   "day": "2026-12-27",
+   "day": "2026-12-28",
    "path": ""
   },
   "https://github.com/Graphify-Labs/graphify": {
-   "day": "2026-12-26",
+   "day": "2026-12-28",
    "path": ""
   },
   "https://github.com/microsoft/TokenEconomizer": {
@@ -66,7 +66,7 @@
    "path": ""
   },
   "https://github.com/Panniantong/Agent-Reach": {
-   "day": "2026-12-24",
+   "day": "2026-12-28",
    "path": ""
   },
   "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-code-setup/README.md": {
@@ -74,7 +74,7 @@
    "path": "plugins/claude-code-setup"
   },
   "https://github.com/affaan-m/ECC": {
-   "day": "2026-12-23",
+   "day": "2026-12-28",
    "path": ""
   }
  },
@@ -580,8 +580,8 @@
   },
   "thedotmack/claude-mem": {
    "release": {
-    "tag": "v17.21.0",
-    "day": "2026-12-27"
+    "tag": "v18.0.1",
+    "day": "2026-12-28"
    },
    "folders": {
     "2026": [
@@ -763,13 +763,17 @@
     "claude-mem-core": [
      "2026-12-24",
      ".claude/skills/claude-mem-core"
+    ],
+    "me": [
+     "2026-12-28",
+     "plugin/skills/me"
     ]
    }
   },
   "pbakaus/impeccable": {
    "release": {
-    "tag": "engine-v0.1.57",
-    "day": "2026-12-27"
+    "tag": "ext-v1.5.8",
+    "day": "2026-12-28"
    },
    "folders": {
     "impeccable": [
@@ -796,15 +800,15 @@
   },
   "tashfeenahmed/freellmapi": {
    "release": {
-    "tag": "v0.16.88",
-    "day": "2026-12-27"
+    "tag": "v0.16.89",
+    "day": "2026-12-28"
    },
    "folders": {}
   },
   "Graphify-Labs/graphify": {
    "release": {
-    "tag": "v0.9.134",
-    "day": "2026-12-26"
+    "tag": "v0.9.137",
+    "day": "2026-12-28"
    },
    "folders": {
     "graphify": [
