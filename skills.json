@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T17:33:10.531Z",
+ "at": "2026-12-31T17:31:29.417Z",
  "rows": {
   "https://github.com/mattpocock/skills/blob/main/skills/in-progress/chief-of-staff/SKILL.md": {
    "day": "2026-12-15",
@@ -18,7 +18,7 @@
    "path": "skills/marketing-psychology"
   },
   "https://github.com/mvanhorn/last30days-skill": {
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "path": ""
   },
   "https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md": {
@@ -30,7 +30,7 @@
    "path": ""
   },
   "https://github.com/thedotmack/claude-mem": {
-   "day": "2026-12-29",
+   "day": "2026-12-31",
    "path": ""
   },
   "https://github.com/pbakaus/impeccable": {
@@ -42,11 +42,11 @@
    "path": ""
   },
   "https://github.com/tashfeenahmed/freellmapi": {
-   "day": "2026-12-29",
+   "day": "2026-12-31",
    "path": ""
   },
   "https://github.com/Graphify-Labs/graphify": {
-   "day": "2026-12-28",
+   "day": "2026-12-30",
    "path": ""
   },
   "https://github.com/microsoft/TokenEconomizer": {
@@ -74,7 +74,7 @@
    "path": "plugins/claude-code-setup"
   },
   "https://github.com/affaan-m/ECC": {
-   "day": "2026-12-28",
+   "day": "2026-12-31",
    "path": ""
   }
  },
@@ -580,8 +580,8 @@
   },
   "thedotmack/claude-mem": {
    "release": {
-    "tag": "v18.1.1",
-    "day": "2026-12-29"
+    "tag": "v18.4.0",
+    "day": "2026-12-30"
    },
    "folders": {
     "2026": [
@@ -800,15 +800,15 @@
   },
   "tashfeenahmed/freellmapi": {
    "release": {
-    "tag": "v0.16.91",
-    "day": "2026-12-29"
+    "tag": "v0.16.93",
+    "day": "2026-12-31"
    },
    "folders": {}
   },
   "Graphify-Labs/graphify": {
    "release": {
-    "tag": "v0.9.137",
-    "day": "2026-12-28"
+    "tag": "v0.9.139",
+    "day": "2026-12-30"
    },
    "folders": {
     "graphify": [
