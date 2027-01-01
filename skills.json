@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T17:31:29.417Z",
+ "at": "2027-01-01T17:44:35.740Z",
  "rows": {
   "https://github.com/mattpocock/skills/blob/main/skills/in-progress/chief-of-staff/SKILL.md": {
    "day": "2026-12-15",
@@ -30,11 +30,11 @@
    "path": ""
   },
   "https://github.com/thedotmack/claude-mem": {
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "path": ""
   },
   "https://github.com/pbakaus/impeccable": {
-   "day": "2026-12-29",
+   "day": "2027-01-01",
    "path": ""
   },
   "https://github.com/rebelytics/one-skill-to-rule-them-all": {
@@ -42,11 +42,11 @@
    "path": ""
   },
   "https://github.com/tashfeenahmed/freellmapi": {
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "path": ""
   },
   "https://github.com/Graphify-Labs/graphify": {
-   "day": "2026-12-30",
+   "day": "2026-12-31",
    "path": ""
   },
   "https://github.com/microsoft/TokenEconomizer": {
@@ -74,7 +74,7 @@
    "path": "plugins/claude-code-setup"
   },
   "https://github.com/affaan-m/ECC": {
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "path": ""
   }
  },
@@ -772,8 +772,8 @@
   },
   "pbakaus/impeccable": {
    "release": {
-    "tag": "engine-v0.1.58",
-    "day": "2026-12-29"
+    "tag": "engine-v0.1.59",
+    "day": "2027-01-01"
    },
    "folders": {
     "impeccable": [
@@ -800,15 +800,15 @@
   },
   "tashfeenahmed/freellmapi": {
    "release": {
-    "tag": "v0.16.93",
-    "day": "2026-12-31"
+    "tag": "v0.16.94",
+    "day": "2027-01-01"
    },
    "folders": {}
   },
   "Graphify-Labs/graphify": {
    "release": {
-    "tag": "v0.9.139",
-    "day": "2026-12-30"
+    "tag": "v0.9.140",
+    "day": "2027-01-01"
    },
    "folders": {
     "graphify": [
@@ -2548,6 +2548,10 @@
     "metric-reconciliation": [
      "2026-12-18",
      "skills/metric-reconciliation"
+    ],
+    "audio-plugin-state-recall": [
+     "2027-01-01",
+     "skills/audio-plugin-state-recall"
     ]
    }
   }
